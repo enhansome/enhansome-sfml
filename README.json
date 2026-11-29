@@ -21,7 +21,7 @@
                 "open_issues": 31,
                 "owner": "SFML",
                 "repo": "imgui-sfml",
-                "stars": 1374,
+                "stars": 1373,
                 "topics": [
                   "binding",
                   "gui",
@@ -45,7 +45,7 @@
                 "language": "C++",
                 "license": "Zlib",
                 "last_commit": "2026-11-17T18:32:36Z",
-                "open_issues": 9,
+                "open_issues": 10,
                 "owner": "texus",
                 "repo": "TGUI",
                 "stars": 1086,
@@ -746,7 +746,7 @@
                     "open_issues": 155,
                     "owner": "SFML",
                     "repo": "SFML",
-                    "stars": 12127,
+                    "stars": 12128,
                     "topics": [
                       "audio",
                       "c-plus-plus",
@@ -1125,7 +1125,7 @@
                     "open_issues": 7,
                     "owner": "Hopson97",
                     "repo": "HopsonCraft",
-                    "stars": 648,
+                    "stars": 649,
                     "topics": [
                       "game",
                       "minecraft",
@@ -1435,7 +1435,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:49:08.874Z",
+    "last_updated": "2026-11-29T01:25:36.520Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome things related to the SFML",
