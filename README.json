@@ -699,11 +699,11 @@
                 "id": 73632818,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T16:00:12Z",
-                "open_issues": 12,
+                "last_commit": "2026-11-30T11:15:01Z",
+                "open_issues": 13,
                 "owner": "fallahn",
                 "repo": "tmxlite",
-                "stars": 469,
+                "stars": 470,
                 "topics": [
                   "android",
                   "cross-platform",
@@ -742,11 +742,11 @@
                     "id": 1524684,
                     "language": "C++",
                     "license": "Zlib",
-                    "last_commit": "2026-11-13T14:54:41Z",
-                    "open_issues": 156,
+                    "last_commit": "2026-12-01T09:05:09Z",
+                    "open_issues": 160,
                     "owner": "SFML",
                     "repo": "SFML",
-                    "stars": 12128,
+                    "stars": 12130,
                     "topics": [
                       "audio",
                       "c-plus-plus",
@@ -1151,7 +1151,7 @@
                     "open_issues": 7,
                     "owner": "tizian",
                     "repo": "Cendric2",
-                    "stars": 308,
+                    "stars": 309,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T04:23:52.876Z"
@@ -1435,7 +1435,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:03:26.200Z",
+    "last_updated": "2026-12-01T09:26:15.767Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome things related to the SFML",
