@@ -1,10 +1,10 @@
 # Awesome SFML with stars
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 546,405 | 🐛 102 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 562,617 | 🐛 101 | 📅 2026-09-02
 
 > A curated list of awesome things related to SFML
 
-Inspired by the lists [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,405 | 🐛 102 | 📅 2026-09-02, [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) ⭐ 33,821 | 🐛 68 | 🌐 Ruby | 📅 2024-06-02, and [awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs) ⭐ 67,696 | 🐛 24 | 📅 2026-09-02.
+Inspired by the lists [awesome](https://github.com/sindresorhus/awesome) ⭐ 562,617 | 🐛 101 | 📅 2026-09-02, [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) ⭐ 33,857 | 🐛 66 | 🌐 Ruby | 📅 2024-06-02, and [awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs) ⭐ 68,020 | 🐛 20 | 📅 2026-09-02.
 
 ### Contributing
 
@@ -37,12 +37,12 @@ Contributions welcome and wanted! Read the [contribution guidelines](CONTRIBUTIO
 ## Components & Libraries
 
 * [imgui-sfml](https://github.com/eliasdaler/imgui-sfml) ⭐ 1,373 | 🐛 31 | 🌐 C++ | 📅 2026-08-21 - ImGui binding for use with SFML.
-* [TGUI](https://github.com/texus/TGUI) ⭐ 1,086 | 🐛 9 | 🌐 C++ | 📅 2026-12-01 - Easy to use cross-platform c++ GUI library for SFML.
-* [SFGUI](https://github.com/TankOs/SFGUI) ⭐ 448 | 🐛 17 | 🌐 C++ | 📅 2026-10-08 - Simple and Fast Graphical User Interface
+* [TGUI](https://github.com/texus/TGUI) ⭐ 1,093 | 🐛 8 | 🌐 C++ | 📅 2026-12-27 - Easy to use cross-platform c++ GUI library for SFML.
+* [SFGUI](https://github.com/TankOs/SFGUI) ⭐ 448 | 🐛 16 | 🌐 C++ | 📅 2026-12-29 - Simple and Fast Graphical User Interface
 * [Thor](https://github.com/Bromeon/Thor) ⚠️ Archived - Extension with various game programming features, like particles, animations, vector operations.
-* [SelbaWard](https://github.com/Hapaxia/SelbaWard) ⭐ 216 | 🐛 3 | 🌐 C++ | 📅 2026-02-14 - A collection of drawables.
+* [SelbaWard](https://github.com/Hapaxia/SelbaWard) ⭐ 216 | 🐛 2 | 🌐 C++ | 📅 2026-12-20 - A collection of drawables.
 * [Candle](https://github.com/MiguelMJ/Candle) ⭐ 143 | 🐛 6 | 🌐 C++ | 📅 2026-10-08 - 2D lighting for SFML
-* [LTBL2](https://github.com/222464/LTBL2) ⭐ 115 | 🐛 4 | 🌐 C++ | 📅 2020-11-28 - A 2D dynamic lighting system with accurate soft shadows.
+* [LTBL2](https://github.com/222464/LTBL2) ⭐ 116 | 🐛 4 | 🌐 C++ | 📅 2020-11-28 - A 2D dynamic lighting system with accurate soft shadows.
 * [Swoosh](https://github.com/TheMaverickProgrammer/Swoosh) ⭐ 73 | 🐛 7 | 🌐 Objective-C | 📅 2024-06-24 - SFML Activity and Segue Mini Library
 * [SFNUL](https://github.com/binary1248/SFNUL) ⭐ 51 | 🐛 1 | 🌐 C++ | 📅 2018-06-12 - Simple and Fast Network Utility Library.
 * [RichText](https://github.com/skyrpex/RichText) ⭐ 46 | 🐛 0 | 🌐 C++ | 📅 2020-01-28 - Rich text class for SFML2. Allows the user to draw lines of text with different styles and colors.
@@ -53,8 +53,8 @@ Contributions welcome and wanted! Read the [contribution guidelines](CONTRIBUTIO
 
 *List of all the known SFML bindings*
 
-* [Rust](https://github.com/jeremyletang/rust-sfml) ⭐ 670 | 🐛 17 | 🌐 Rust | 📅 2026-06-01
-* [Crystal](https://github.com/BlaXpirit/crsfml) ⭐ 356 | 🐛 5 | 🌐 Crystal | 📅 2025-11-23
+* [Rust](https://github.com/jeremyletang/rust-sfml) ⭐ 671 | 🐛 17 | 🌐 Rust | 📅 2026-06-01
+* [Crystal](https://github.com/BlaXpirit/crsfml) ⭐ 354 | 🐛 5 | 🌐 Crystal | 📅 2025-11-23
 * [Python](https://github.com/intjelic/python-sfml) ⭐ 187 | 🐛 23 | 🌐 Cython | 📅 2026-03-25
 * [Julia](https://github.com/zyedidia/SFML.jl) ⭐ 93 | 🐛 18 | 🌐 Julia | 📅 2018-10-11
 * [Nim](https://github.com/oprypin/nim-csfml) ⭐ 84 | 🐛 0 | 🌐 Nim | 📅 2022-10-16
@@ -63,7 +63,7 @@ Contributions welcome and wanted! Read the [contribution guidelines](CONTRIBUTIO
 * [Haskell](https://github.com/SFML-haskell/SFML) ⭐ 46 | 🐛 7 | 🌐 Haskell | 📅 2025-10-19
 * [Ada](https://github.com/mgrojo/ASFML) ⭐ 43 | 🐛 1 | 🌐 Ada | 📅 2026-08-28
 * [Free Pascal Compiler aka FPC](https://github.com/DJMaster/csfml-fpc) ⭐ 16 | 🐛 0 | 🌐 Pascal | 📅 2020-09-12
-* [Euphoria](https://github.com/gAndy50/EuSFML2) ⭐ 5 | 🐛 0 | 🌐 Euphoria | 📅 2022-09-25
+* [Euphoria](https://github.com/gAndy50/EuSFML2) ⭐ 5 | 🐛 0 | 🌐 Euphoria | 📅 2026-12-02
 * [C](https://www.sfml-dev.org/download/csfml)
 * [.Net (C#, VB.Net etc.)](https://www.sfml-dev.org/download/sfml.net)
 * D
@@ -81,7 +81,7 @@ Contributions welcome and wanted! Read the [contribution guidelines](CONTRIBUTIO
 
 *Non-Game specific Library bundles, that provide reuseable functions*
 
-* [tmxlite](https://github.com/fallahn/tmxlite) ⭐ 470 | 🐛 12 | 🌐 C++ | 📅 2026-12-02 -  Lightweight C++14 parser for Tiled tmx files.
+* [tmxlite](https://github.com/fallahn/tmxlite) ⭐ 473 | 🐛 13 | 🌐 C++ | 📅 2026-12-28 -  Lightweight C++14 parser for Tiled tmx files.
 
 ## Tools
 
@@ -92,7 +92,7 @@ Contributions welcome and wanted! Read the [contribution guidelines](CONTRIBUTIO
 ## Websites
 
 * [www.sfml-dev.org](https://www.sfml-dev.org/) - Official site.
-  * The [community wiki](https://github.com/SFML/SFML/wiki/) ⭐ 12,135 | 🐛 160 | 🌐 C++ | 📅 2026-12-01
+  * The [community wiki](https://github.com/SFML/SFML/wiki/) ⭐ 12,156 | 🐛 164 | 🌐 C++ | 📅 2026-12-17
   * The [official tutorials](https://www.sfml-dev.org/tutorials/)
   * The [online API documentation](https://www.sfml-dev.org/documentation/)
   * The [community forum](https://en.sfml-dev.org/forums/) ([French](https://fr.sfml-dev.org/forums/))
@@ -124,11 +124,11 @@ Contributions welcome and wanted! Read the [contribution guidelines](CONTRIBUTIO
 
 ## Engines
 
-* [ObEngine](https://github.com/Sygmei/ObEngine) ⭐ 868 | 🐛 124 | 🌐 C++ | 📅 2026-07-09 - 2D Game Engine with Lua Scripting made on top of SFML!
+* [ObEngine](https://github.com/Sygmei/ObEngine) ⭐ 872 | 🐛 124 | 🌐 C++ | 📅 2026-07-09 - 2D Game Engine with Lua Scripting made on top of SFML!
 * [is::Engine](https://github.com/Is-Daouda/is-Engine) ⭐ 236 | 🐛 3 | 🌐 C | 📅 2026-09-14 - Game Engine developed with the SFML library to create games on Android and PC
 * [xygineXT](https://github.com/fallahn/xygine) ⭐ 219 | 🐛 11 | 🌐 C++ | 📅 2024-03-17 - 2D engine / framework built around SFML.
 * [SFML-Game-Framework](https://github.com/Hopson97/SFML-Game-Framework) ⭐ 155 | 🐛 3 | 🌐 C++ | 📅 2023-01-29 - Very, very simple and barebones framework for games and that.
-* [Vigilante-Game-Framework](https://github.com/gamepopper/Vigilante-Game-Framework) ⭐ 72 | 🐛 0 | 🌐 C++ | 📅 2026-06-07 - 2D/3D C++ game framework written for use with SFML.
+* [Vigilante-Game-Framework](https://github.com/gamepopper/Vigilante-Game-Framework) ⭐ 73 | 🐛 0 | 🌐 C++ | 📅 2026-06-07 - 2D/3D C++ game framework written for use with SFML.
 * [Nero Game Engine](https://github.com/NeroGames/Nero-Game-Engine) ⭐ 61 | 🐛 1 | 🌐 C++ | 📅 2024-02-02 - Advanced SFML Game Engine, Designed to be Simple and Intuitive
 * [SFML3-Game-Template](https://github.com/nantr0nic/sfml3-game-template) ⭐ 4 | 🐛 0 | 🌐 C++ | 📅 2026-05-15 - A data-oriented C++23 starter template for game development using SFML 3.
 
@@ -138,8 +138,8 @@ Contributions welcome and wanted! Read the [contribution guidelines](CONTRIBUTIO
 
 *Games with Open Source licenses*
 
-* [HopsonCraft](https://github.com/Hopson97/HopsonCraft) ⭐ 649 | 🐛 7 | 🌐 C++ | 📅 2024-02-17 - A minecraft clone written using C++, SFML, OpenGL and GLEW.
-* [Cendric](https://github.com/tizian/Cendric2) ⭐ 309 | 🐛 7 | 🌐 C | 📅 2026-10-26 - Cendric is part top-down RPG and part puzzle platformer.
+* [HopsonCraft](https://github.com/Hopson97/HopsonCraft) ⭐ 653 | 🐛 7 | 🌐 C++ | 📅 2024-02-17 - A minecraft clone written using C++, SFML, OpenGL and GLEW.
+* [Cendric](https://github.com/tizian/Cendric2) ⭐ 313 | 🐛 7 | 🌐 C | 📅 2026-10-26 - Cendric is part top-down RPG and part puzzle platformer.
 * [Witch Blast](https://github.com/Cirrus-Minor/witchblast) ⭐ 229 | 🐛 12 | 🌐 C++ | 📅 2023-12-13 - Witch Blast is a free roguelite dungeon crawl shooter heavily inspired from Binding Of Isaac.
 * [sfml-snake](https://github.com/ParadoxZero/sfml-snake) ⭐ 113 | 🐛 6 | 🌐 C++ | 📅 2026-01-02 - Snake game in C++.
 * [Pseuthe](https://github.com/fallahn/pseuthe) ⭐ 49 | 🐛 1 | 🌐 C++ | 📅 2020-12-30 - Pseuthe (pronounced 'soothe') is an abstract audio / visual experience, with casual gameplay elements.
@@ -201,4 +201,4 @@ Contributions welcome and wanted! Read the [contribution guidelines](CONTRIBUTIO
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
